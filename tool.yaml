@@ -1,0 +1,67 @@
+name: tdee-macro-calculator
+title: TDEE & Macro Calculator
+description: Calculate BMR, TDEE, a goal-based calorie target and daily and per-meal protein, carb and fat grams from age, sex, weight, height and activity level. Deterministic and instant.
+version: "0.1"
+upstream: none
+requirements: []
+input:
+  properties:
+    sex:
+      title: Sex
+      type: string
+      editor: select
+      enum: [male, female]
+      description: "Biological sex used by the Mifflin-St Jeor equation. Accepted values: male or female."
+      prefill: male
+    ageYears:
+      title: Age (years)
+      type: number
+      editor: number
+      description: "Age in years, between 15 and 100."
+      prefill: 30
+    weightKg:
+      title: Weight (kg)
+      type: number
+      editor: number
+      description: "Body weight in kilograms, between 30 and 300."
+      prefill: 80
+    heightCm:
+      title: Height (cm)
+      type: number
+      editor: number
+      description: "Height in centimetres, between 100 and 250."
+      prefill: 180
+    activityLevel:
+      title: Activity level
+      type: string
+      editor: select
+      enum: [sedentary, light, moderate, active, veryActive]
+      default: moderate
+      description: "Activity multiplier: sedentary 1.2, light 1.375, moderate 1.55, active 1.725, veryActive 1.9."
+    goal:
+      title: Goal
+      type: string
+      editor: select
+      enum: [lose, maintain, gain]
+      default: maintain
+      description: "lose = 20 percent calorie deficit, maintain = TDEE, gain = 10 percent surplus."
+    dietType:
+      title: Diet type
+      type: string
+      editor: select
+      enum: [balanced, highProtein, lowCarb, keto]
+      default: balanced
+      description: "Macro split of calories (protein/carbs/fat): balanced 25/45/30, highProtein 35/35/30, lowCarb 30/20/50, keto 20/5/75."
+    mealsPerDay:
+      title: Meals per day
+      type: integer
+      editor: number
+      default: 3
+      description: "Whole number of meals from 1 to 8; calories and macros are split equally across them."
+  required: [sex, ageYears, weightKg, heightCm]
+pricing:
+  event: calculation
+  title: Calculation completed
+  usd: 0.001
+limits:
+  memoryMbytes: 256
