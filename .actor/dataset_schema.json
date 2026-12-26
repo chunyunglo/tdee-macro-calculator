@@ -1,0 +1,201 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "status": {
+        "description": "status",
+        "example": "ok"
+      },
+      "sex": {
+        "description": "sex",
+        "example": "male"
+      },
+      "ageYears": {
+        "description": "ageYears",
+        "example": 30
+      },
+      "weightKg": {
+        "description": "weightKg",
+        "example": 80
+      },
+      "heightCm": {
+        "description": "heightCm",
+        "example": 180
+      },
+      "activityLevel": {
+        "description": "activityLevel",
+        "example": "moderate"
+      },
+      "goal": {
+        "description": "goal",
+        "example": "maintain"
+      },
+      "dietType": {
+        "description": "dietType",
+        "example": "balanced"
+      },
+      "formula": {
+        "description": "formula",
+        "example": "Mifflin-St Jeor"
+      },
+      "bmr": {
+        "description": "bmr",
+        "example": 1780
+      },
+      "tdee": {
+        "description": "tdee",
+        "example": 2759
+      },
+      "targetCalories": {
+        "description": "targetCalories",
+        "example": 2759
+      },
+      "proteinGrams": {
+        "description": "proteinGrams",
+        "example": 172.4
+      },
+      "carbsGrams": {
+        "description": "carbsGrams",
+        "example": 310.4
+      },
+      "fatGrams": {
+        "description": "fatGrams",
+        "example": 92
+      },
+      "bmi": {
+        "description": "bmi",
+        "example": 24.7
+      },
+      "mealsPerDay": {
+        "description": "mealsPerDay",
+        "example": 3
+      },
+      "caloriesPerMeal": {
+        "description": "caloriesPerMeal",
+        "example": 920
+      },
+      "proteinPerMealGrams": {
+        "description": "proteinPerMealGrams",
+        "example": 57.5
+      },
+      "carbsPerMealGrams": {
+        "description": "carbsPerMealGrams",
+        "example": 103.5
+      },
+      "fatPerMealGrams": {
+        "description": "fatPerMealGrams",
+        "example": 30.7
+      },
+      "warning": {
+        "description": "warning",
+        "example": null
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "status",
+          "sex",
+          "ageYears",
+          "weightKg",
+          "heightCm",
+          "activityLevel",
+          "goal",
+          "dietType",
+          "formula",
+          "bmr",
+          "tdee",
+          "targetCalories",
+          "proteinGrams",
+          "carbsGrams",
+          "fatGrams",
+          "bmi",
+          "mealsPerDay",
+          "caloriesPerMeal",
+          "proteinPerMealGrams",
+          "carbsPerMealGrams",
+          "fatPerMealGrams",
+          "warning"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "status": {
+            "label": "status"
+          },
+          "sex": {
+            "label": "sex"
+          },
+          "ageYears": {
+            "label": "ageYears"
+          },
+          "weightKg": {
+            "label": "weightKg"
+          },
+          "heightCm": {
+            "label": "heightCm"
+          },
+          "activityLevel": {
+            "label": "activityLevel"
+          },
+          "goal": {
+            "label": "goal"
+          },
+          "dietType": {
+            "label": "dietType"
+          },
+          "formula": {
+            "label": "formula"
+          },
+          "bmr": {
+            "label": "bmr"
+          },
+          "tdee": {
+            "label": "tdee"
+          },
+          "targetCalories": {
+            "label": "targetCalories"
+          },
+          "proteinGrams": {
+            "label": "proteinGrams"
+          },
+          "carbsGrams": {
+            "label": "carbsGrams"
+          },
+          "fatGrams": {
+            "label": "fatGrams"
+          },
+          "bmi": {
+            "label": "bmi"
+          },
+          "mealsPerDay": {
+            "label": "mealsPerDay"
+          },
+          "caloriesPerMeal": {
+            "label": "caloriesPerMeal"
+          },
+          "proteinPerMealGrams": {
+            "label": "proteinPerMealGrams"
+          },
+          "carbsPerMealGrams": {
+            "label": "carbsPerMealGrams"
+          },
+          "fatPerMealGrams": {
+            "label": "fatPerMealGrams"
+          },
+          "warning": {
+            "label": "warning"
+          }
+        }
+      }
+    }
+  }
+}
